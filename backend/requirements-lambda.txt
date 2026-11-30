@@ -5,7 +5,7 @@
 # バージョンの固定は requirements.txt と揃える。
 fastapi
 pydantic-settings
-httpx==0.28.1
+httpx==0.29.0
 supabase==2.34.1
 mangum
 PyJWT[crypto]
